@@ -3,7 +3,7 @@
 
 package:
   name: r-ufs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7dc83b368a6982fb76b47020500df02768694f9e6d1835de6dcf1493d347e43d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
